@@ -1,0 +1,25 @@
+Package: moodplotr
+Type: Package
+Title: Playful Tools for Mood Tracking and Everyday Data Analysis
+Version: 0.0.1
+Authors@R: c(person("Maynard", "Lee", email = "li_zihan_777@163.com", role = c("aut", "cre")))
+Description: A playful learning package for exploring everyday life data.
+    It provides simple tools to clean, summarize, visualize, and model
+    mood tracking data, such as sleep, coffee intake, exercise, weather,
+    and daily emotions. The package is designed for practicing R package
+    development with fun and interpretable examples.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+Depends:
+    R (>= 4.1.0)
+Imports:
+    ggplot2,
+    stats
+Suggests:
+    testthat (>= 3.0.0),
+    knitr,
+    rmarkdown
+Config/testthat/edition: 3
